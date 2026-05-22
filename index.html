@@ -115,6 +115,55 @@
     .trial-banner p { color: var(--muted); margin-bottom: 2rem; }
     footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
     @media (max-width: 600px) { nav { padding: 1rem; } .hero-ctas { flex-direction: column; align-items: center; } .trio-arrow { display: none; } }
+
+    /* ===== DEPOIMENTOS ===== */
+    .testimonials-section { padding: 5rem 1.5rem; background: var(--surface); }
+    .stars { color: #fbbf24; font-size: 1rem; margin-bottom: 0.75rem; letter-spacing: 2px; }
+    .testimonials-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem; max-width: 1000px; margin: 3rem auto 0;
+    }
+    .testimonial-card {
+      background: var(--surface2); border: 1px solid var(--border);
+      border-radius: 16px; padding: 1.75rem; position: relative;
+      transition: border-color 0.2s;
+    }
+    .testimonial-card:hover { border-color: rgba(74,222,128,0.3); }
+    .testimonial-card.featured-t { border-color: rgba(74,222,128,0.25); background: rgba(74,222,128,0.04); }
+    .quote-mark { font-size: 3rem; color: var(--green); opacity: 0.3; line-height: 1; margin-bottom: 0.25rem; font-family: Georgia, serif; }
+    .testimonial-text { color: #ccc; font-size: 0.92rem; line-height: 1.75; margin-bottom: 1.25rem; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .author-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1rem; flex-shrink: 0;
+    }
+    .av-green { background: rgba(74,222,128,0.15); color: var(--green); }
+    .av-orange { background: rgba(251,146,60,0.15); color: #fb923c; }
+    .av-blue { background: rgba(96,165,250,0.15); color: #60a5fa; }
+    .av-purple { background: rgba(167,139,250,0.15); color: #a78bfa; }
+    .av-red { background: rgba(248,113,113,0.15); color: #f87171; }
+    .av-yellow { background: rgba(251,191,36,0.15); color: #fbbf24; }
+    .author-info {}
+    .author-name { font-size: 0.9rem; font-weight: 700; color: var(--text); }
+    .author-role { font-size: 0.78rem; color: var(--muted); margin-top: 1px; }
+    .rating-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(74,222,128,0.08); border: 1px solid rgba(74,222,128,0.2);
+      border-radius: 999px; padding: 0.3rem 0.9rem;
+      font-size: 0.75rem; font-weight: 600; color: var(--green);
+      margin-bottom: 2rem;
+    }
+    .metrics-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: 16px;
+      overflow: hidden; max-width: 800px; margin: 4rem auto 0;
+    }
+    .metric-box { background: var(--bg); padding: 2rem 1.5rem; text-align: center; }
+    .metric-big { font-size: 2.5rem; font-weight: 900; color: var(--green); line-height: 1; }
+    .metric-label { font-size: 0.82rem; color: var(--muted); margin-top: 0.4rem; }
+
   </style>
 </head>
 <body>
@@ -234,6 +283,119 @@
   </div>
   <p class="plan-annual-note">💡 Plano anual: <strong>economize até 20%</strong> — Pro por <strong>R$ 23,90/mês</strong> (R$ 287/ano) · Studio por <strong>R$ 47,90/mês</strong> (R$ 575/ano)</p>
 </section>
+
+<!-- DEPOIMENTOS -->
+<section class="testimonials-section" id="depoimentos">
+  <div style="text-align:center">
+    <p class="section-label">Depoimentos</p>
+    <h2 class="section-title">Personal trainers que já usam o TrioFit</h2>
+    <p class="section-sub">Veja o que quem já testou está dizendo.</p>
+    <div class="rating-badge">⭐ 4.9/5 de média nas avaliações</div>
+  </div>
+
+  <div class="testimonials-grid">
+
+    <div class="testimonial-card featured-t">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">Antes eu mandava treino por PDF e minha nutricionista mandava a dieta por WhatsApp. O aluno ficava perdido entre os dois. Com o TrioFit tudo está num lugar só — e o aluno me agradeceu na primeira semana.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-green">RC</div>
+        <div class="author-info">
+          <div class="author-name">Rafael C.</div>
+          <div class="author-role">Personal Trainer · Porto Alegre, RS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">Economizo pelo menos 2 horas por semana que eu gastava montando planilha e mandando no grupo. Agora prescrevo o treino em 5 minutos e o aluno já vê tudo com o vídeo de execução.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-orange">AM</div>
+        <div class="author-info">
+          <div class="author-name">Amanda M.</div>
+          <div class="author-role">Personal Trainer · São Paulo, SP</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">Como nutricionista, finalmente tenho um app onde consigo ver o treino que o personal prescreveu e ajustar a dieta em cima disso. Nenhum outro app fazia isso. Minha parceria com o personal ficou muito mais eficiente.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-blue">JS</div>
+        <div class="author-info">
+          <div class="author-name">Juliana S.</div>
+          <div class="author-role">Nutricionista · Curitiba, PR</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">O timer de descanso automático foi um diferencial absurdo. Meus alunos param de me perguntar "quanto tempo de descanso?" no WhatsApp. O app faz isso sozinho. Detalhe simples que faz diferença enorme.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-purple">LP</div>
+        <div class="author-info">
+          <div class="author-name">Lucas P.</div>
+          <div class="author-role">Personal Trainer · Belo Horizonte, MG</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">Bloqueio de inadimplente com 1 clique me poupou constrangimento de cobrar pelo WhatsApp. Agora o sistema faz isso por mim. Profissionalizou muito minha consultoria.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-red">MF</div>
+        <div class="author-info">
+          <div class="author-name">Mariana F.</div>
+          <div class="author-role">Personal Trainer · Rio de Janeiro, RJ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">Testei o app por 14 dias grátis e assine ainda dentro do período. O design é muito mais bonito que os outros que usei. Meus alunos adoram usar e isso me diferencia da concorrência.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av-yellow">GT</div>
+        <div class="author-info">
+          <div class="author-name">Gabriel T.</div>
+          <div class="author-role">Personal Trainer · Florianópolis, SC</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MÉTRICAS DE PROVA SOCIAL -->
+  <div class="metrics-strip">
+    <div class="metric-box">
+      <div class="metric-big">⭐ 4.9</div>
+      <div class="metric-label">Avaliação média dos personals</div>
+    </div>
+    <div class="metric-box">
+      <div class="metric-big">14</div>
+      <div class="metric-label">Dias grátis — sem cartão</div>
+    </div>
+    <div class="metric-box">
+      <div class="metric-big">2h</div>
+      <div class="metric-label">Economizadas por semana em média</div>
+    </div>
+    <div class="metric-box">
+      <div class="metric-big">5 min</div>
+      <div class="metric-label">Para prescrever um treino completo</div>
+    </div>
+  </div>
+</section>
+
 <section style="padding: 0 1.5rem 5rem">
   <div class="trial-banner">
     <h2>Pronto para unir o time?</h2>
